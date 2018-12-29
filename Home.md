@@ -33,7 +33,7 @@
 `mysql> FLUSH PRIVILEGES;`  
 `mysql> exit;` 
 6. Миграции и синхронизация с базой данных   
-`(virt)$ python ./manage.py makemigrations`
+`(virt)$ python ./manage.py makemigrations`  
 `(virt)$ python ./manage.py migrate --run-syncdb`
 7. Создание пользователя для админки Django (только при 1-ом клонировании)  
 `(virt)$ python ./manage.py createsuperuser`  
